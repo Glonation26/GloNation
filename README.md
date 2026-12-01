@@ -6,7 +6,12 @@ Glonation is a fitness/health business focused on giving our customer all the to
 We are the Entrepreneurship 1 class at CRHS, and our goal with GloNation is to get all our customers to their healthiest version of their self.
 
 ## Website
-`index.html` is our complete website in a single file: memberships, shop with Virtual Enterprise buy buttons, cart, English/Spanish switch, the Glo Lab workout timer and activity rings, and our contact info.
+- **content.js**: products, prices, sizes, codes, buy links, memberships, contact links ✏️
+- **text.js**: every sentence on the site, in English and Spanish ✏️
+- **photos/**: product photos and logo 📷
+- **index.html**: the design (no need to edit)
+
+👉 **New to editing? Read [EDITING.md](EDITING.md) first.**
 
 To publish it, turn on GitHub Pages: **Settings → Pages → Deploy from a branch → main → / (root) → Save**.
 
