@@ -180,6 +180,24 @@ window.GLONATION_TEXT = {
     es: "Creada y dirigida por la clase de Emprendimiento 1 de CRHS.",
   },
 
+  // ---------- 🎁 BUNDLE DEALS ----------
+  bunH: {
+    en: "Bundle deals",
+    es: "Paquetes especiales",
+  },
+  bunP: {
+    en: "Our trade-show favorites, paired up. Grab two GloNation essentials together.",
+    es: "Nuestros favoritos de la feria, en pareja. Llévate dos esenciales GloNation juntos.",
+  },
+  bunTag: {
+    en: "Bundle",
+    es: "Paquete",
+  },
+  addBundle: {
+    en: "Add bundle to cart",
+    es: "Agregar paquete",
+  },
+
   // ---------- 🛍️ SHOP ----------
   shopH: {
     en: "Shop GloNation",

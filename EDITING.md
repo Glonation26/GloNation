@@ -5,7 +5,7 @@ You don't need to know how to code. Almost everything is in **two files**:
 | To change… | Open this file |
 |---|---|
 | Products, prices, sizes, codes, buy links, photos | **content.js** |
-| Memberships, perks, membership prices | **content.js** |
+| Bundle deals and memberships | **content.js** |
 | Email, Instagram, TikTok, Facebook links | **content.js** (at the top) |
 | Any sentence, heading or button on the site (English + Spanish) | **text.js** |
 | Photos | the **photos** folder |
@@ -63,6 +63,12 @@ Copy a whole product block (from `{` to `},`), paste it right after another prod
       photos: ["hat.webp", "hat-blue.jpg"],
 ```
 The first photo is the one shown first.
+
+### Add a bundle's Buy on VE link
+In **content.js**, scroll to `bundles:`. Paste the link between the quote marks after `buyLink:`. The Buy on VE button appears once there's a link (an empty `""` keeps it hidden). The same works for any product.
+```
+      buyLink: "https://portal.veinternational.org/buybuttons/...",
+```
 
 ### Change a membership perk or price
 In **content.js**, scroll to `memberships:`. Edit the `perks` lists (English `en:` and Spanish `es:`) or the `price:` number.

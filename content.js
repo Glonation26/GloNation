@@ -28,6 +28,7 @@ window.GLONATION = {
   //  photos: file names inside the photos folder. The first one shows first.
   //  badge: optional little label on the photo. Delete the whole badge line to remove it.
   //  sizes: one line per size. "photo" (optional) = which photo to show for that size (1 = first).
+  //  buyLink: "" (empty) hides the Buy on VE button for that product.
   products: [
     {
       category: "clothing",
@@ -53,6 +54,16 @@ window.GLONATION = {
         { size: { en: "Big", es: "Grande" }, code: "HT-BG-GL-001", price: 29.99 },
         { size: { en: "Tall", es: "Alta" }, code: "HT-TL-GL-002", price: 29.99 },
         { size: { en: "Oversize", es: "Extragrande" }, code: "HT-OS-GL-003", price: 29.99 },
+      ],
+    },
+    {
+      category: "clothing",
+      name:        { en: "GloNation Cooling Hat", es: "Gorra Refrescante GloNation" },
+      description: { en: "Breathable mesh-back cap that keeps you cool on hot runs.", es: "Gorra con malla transpirable que te mantiene fresco en carreras con calor." },
+      buyLink: "",   // 👈 paste the VE buy link here (leave "" to hide the Buy on VE button)
+      photos: ["cooling-hat.webp"],
+      sizes: [
+        { size: { en: "Adjustable", es: "Ajustable" }, code: "CH-AD-GL-020", price: 34.99 },
       ],
     },
     {
@@ -123,6 +134,34 @@ window.GLONATION = {
       sizes: [
         { size: { en: "One size", es: "Talla única" }, code: "KC-MC-GL-022", price: 10.00 },
       ],
+    },
+  ],
+
+  // ---------- 🎁 BUNDLE DEALS (shown above the Shop) ----------
+  //  price: the bundle price (a plain number).
+  //  photos: one photo per item, from the photos folder. Two look best.
+  //  buyLink: "" (empty) hides the Buy on VE button until you paste the link in.
+  bundles: [
+    {
+      name:     { en: "Hydration + Running Shirt", es: "Hidratación + Camiseta para Correr" },
+      includes: { en: "Intelligent Water Bottle + Running T-Shirt", es: "Botella Inteligente + Camiseta para Correr" },
+      price: 53.98,
+      buyLink: "",
+      photos: ["bottle-16oz.webp", "shirt-front.webp"],
+    },
+    {
+      name:     { en: "Running Watch + Cooling Hat", es: "Reloj para Correr + Gorra Refrescante" },
+      includes: { en: "Running Tracker Watch + Cooling Hat", es: "Reloj Rastreador + Gorra Refrescante" },
+      price: 79.98,
+      buyLink: "",
+      photos: ["watch-black.webp", "cooling-hat.webp"],
+    },
+    {
+      name:     { en: "Training Belt + Collectible", es: "Cinturón de Entrenamiento + Coleccionable" },
+      includes: { en: "Weighted Belt + Collectible Fitness Figurine", es: "Cinturón con Peso + Figura Coleccionable" },
+      price: 84.98,
+      buyLink: "",
+      photos: ["weighted-belt.webp", "figurine.webp"],
     },
   ],
 
