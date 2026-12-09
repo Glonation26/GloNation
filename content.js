@@ -157,10 +157,10 @@ window.GLONATION = {
       photos: ["watch-black.webp", "cooling-hat.webp"],
     },
     {
-      name:     { en: "Training Belt + Collectible", es: "Cinturón de Entrenamiento + Coleccionable" },
-      includes: { en: "Weighted Belt + Collectible Fitness Figurine", es: "Cinturón con Peso + Figura Coleccionable" },
+      name:     { en: "Gym Bundle", es: "Paquete de Gimnasio" },
+      includes: { en: "Training Belt + Collectible: Weighted Belt + Collectible Fitness Figurine", es: "Cinturón de Entrenamiento + Coleccionable: Cinturón con Peso + Figura Coleccionable" },
       price: 84.98,
-      buyLink: "",
+      buyLink: "https://portal.veinternational.org/buybuttons/us0110774/btn/training-belt-collectible-8383/",
       photos: ["weighted-belt.webp", "figurine.webp"],
     },
   ],
