@@ -143,10 +143,10 @@ window.GLONATION = {
   //  buyLink: "" (empty) hides the Buy on VE button until you paste the link in.
   bundles: [
     {
-      name:     { en: "Hydration + Running Shirt", es: "Hidratación + Camiseta para Correr" },
-      includes: { en: "Intelligent Water Bottle + Running T-Shirt", es: "Botella Inteligente + Camiseta para Correr" },
+      name:     { en: "Runners Bundle", es: "Paquete para Corredores" },
+      includes: { en: "Hydration + Running Shirt: Intelligent Water Bottle + Running T-Shirt", es: "Hidratación + Camiseta para Correr: Botella Inteligente + Camiseta para Correr" },
       price: 53.98,
-      buyLink: "",
+      buyLink: "https://portal.veinternational.org/buybuttons/us0110774/btn/hydration-running-shirt-8181/",
       photos: ["bottle-16oz.webp", "shirt-front.webp"],
     },
     {
