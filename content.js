@@ -150,10 +150,10 @@ window.GLONATION = {
       photos: ["bottle-16oz.webp", "shirt-front.webp"],
     },
     {
-      name:     { en: "Running Watch + Cooling Hat", es: "Reloj para Correr + Gorra Refrescante" },
-      includes: { en: "Running Tracker Watch + Cooling Hat", es: "Reloj Rastreador + Gorra Refrescante" },
+      name:     { en: "Summer Bundle", es: "Paquete de Verano" },
+      includes: { en: "Running Watch + Cooling Hat: Running Tracker Watch + Cooling Hat", es: "Reloj para Correr + Gorra Refrescante: Reloj Rastreador + Gorra Refrescante" },
       price: 79.98,
-      buyLink: "",
+      buyLink: "https://portal.veinternational.org/buybuttons/us0110774/btn/runningwatch-8282/",
       photos: ["watch-black.webp", "cooling-hat.webp"],
     },
     {
